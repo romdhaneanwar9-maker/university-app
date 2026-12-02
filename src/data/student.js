@@ -1,0 +1,40 @@
+import heroImage from "../assets/hero.png";
+
+export const initialEtudiants = [
+  {
+    id: 1,
+    prenom: "Slim",
+    nom: "Boubaker",
+    email: "slimboubaker@gmail.com",
+    telephone: "+216 99 999 999",
+    filiere: "Génie Logiciel et Systèmes d'Information",
+    anneeEtude: "2ème année",
+    groupe: "GLSI 2",
+    ville: "Mahdia",
+    image: heroImage,
+  },
+  {
+    id: 2,
+    prenom: "Sarra",
+    nom: "Trabelsi",
+    email: "sarra.trabelsi@gmail.com",
+    telephone: "+216 11 111 111",
+    filiere: "Licence Computer Science",
+    anneeEtude: "1ère année",
+    groupe: "LCS 1",
+    ville: "Sousse",
+    image: heroImage,
+  },
+  {
+    id: 3,
+    prenom: "Mariem",
+    nom: "Khalfallah",
+    email: "mariem.khalfallah@gmail.com",
+    telephone: "+216 27 567 890",
+    filiere: "Licence Business Computing",
+    anneeEtude: "2ème année",
+    groupe: "LBC 2",
+    ville: "",
+    image: heroImage,
+  },
+];
